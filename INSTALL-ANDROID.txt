@@ -1,42 +1,33 @@
 ELO Mobile 1.2.0 - Android install
 
-Recommended file:
-  ELO-Android-arm64.apk
-  Size: 125,610,544 bytes
-  SHA-256: F723CC24C097E4AFEAE30D0A69260E65B1F2F7F950E6BE5F8D57C1798DEDAD67
+Download:
+  ELO.apk
+  Size: 155,917,127 bytes
+  SHA-256: 3DAE0F2FD28CE3A5571FEB2DC09FF6D7E8A349844B415AFFE58D6593E7DC6759
 
 Requirements:
   - Android 7.0 or newer
-  - 64-bit ARM device (arm64-v8a)
+  - Real arm64 Android phone or BlueStacks with ARM translation
 
 Install:
   1. Uninstall old ELO or Elo FN if Android reports a signature conflict.
-  2. Open ELO-Android-arm64.apk and allow installs from your browser/file manager.
+  2. Open ELO.apk and allow installs from your browser/file manager.
   3. Open ELO.
   4. Tap Link Discord.
   5. Sign in at https://elofn.dev/mobile with Discord.
-     - The page shows your ELO Email and ELO Password.
-     - Copy the app-link code if you want to link this install.
-  6. Paste the code into ELO and tap Link account.
-  7. Tap LAUNCH ELO.
+  6. Copy the app-link code into ELO and tap Link account.
+  7. Tap SET UP ELO and allow Android to install the bundled game.
+  8. Finish the one-time setup prompt, then tap LAUNCH ELO.
+
+Once you are in the game, head back to:
+  https://elofn.dev/mobile
+to get your username and password.
 
 If the game shows the Elo Email / Elo Password screen:
-  - Go to https://elofn.dev/mobile with Discord.
-  - Copy ELO Email and ELO Password.
+  - Copy the email and password from https://elofn.dev/mobile.
   - Paste them into the game and tap LOG IN.
   - Or open ELO -> Settings -> Copy login.
 
-The app stores the game login. If auto sign-in does not work on your device,
-use the copy/paste method above.
-
-Legacy two-step builds:
-  ELO.apk         155,917,127 bytes
-                  701CF17F5A2A9AFDCA0F62E8AC1F62448F95C00DC4F1E80EB616A41C6A601A03
-  ELO-arm64.apk   122,436,421 bytes
-                  6BDC5128AB168109F921B73D22AB8A842E3D6ECA6DB6B61AB1B8396444452C55
-
-Notes:
-  - The game package is com.epicgames.fortnite (ELO 9.10.0).
-  - The game icon is hidden; only ELO appears in the app drawer.
-  - Discord linking is required before setup/launch.
-  - Never share your ELO password or Discord token.
+The game icon is hidden; only ELO appears in the app drawer.
+Discord linking is required before setup or launch.
+Never share your ELO password or Discord token.
