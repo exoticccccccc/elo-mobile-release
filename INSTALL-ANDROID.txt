@@ -1,85 +1,42 @@
-ELO Launcher 1.2.0 - Android install
+ELO Mobile 1.2.0 - Android install
 
-1. Copy ELO.apk to your phone or BlueStacks.
-2. Open it and allow "Install unknown apps" for your file manager/browser if asked.
-3. Open ELO.
-4. Link Discord first. The install and launch buttons stay locked until this
-   device is linked.
-   - Tap Link Discord.
-   - Sign in with Discord at elofn.dev/mobile.
-   - Copy the one-time code shown on the website.
-   - Paste it into the app and tap Link account.
-5. Tap SET UP ELO on Home.
-6. Android will ask to allow installs from ELO. Allow it, then tap SET UP ELO again.
-7. Finish the one-time game setup prompt. After this, the button says LAUNCH ELO.
-8. When ELO asks for storage/All files access, allow it. This lets the launcher
-   write the game login file so you go straight to the lobby.
-9. The launcher opens the game automatically when the install finishes.
-   If it does not, open ELO and tap Launch.
+Recommended file:
+  ELO-Android-arm64.apk
+  Size: 125,610,544 bytes
+  SHA-256: F723CC24C097E4AFEAE30D0A69260E65B1F2F7F950E6BE5F8D57C1798DEDAD67
 
-After Discord is linked, the app stores your ELO game login privately and
-auto-signs you in on launch. The website only shows the one-time code, never
-your email or password. If the game ever asks you to log in manually, open
-ELO Settings and tap Copy login, then paste it in the game.
+Requirements:
+  - Android 7.0 or newer
+  - 64-bit ARM device (arm64-v8a)
 
-Discord is required. The launcher uses the same Discord account as the PC
-launcher and does not create random usernames.
+Install:
+  1. Uninstall old ELO or Elo FN if Android reports a signature conflict.
+  2. Open ELO-Android-arm64.apk and allow installs from your browser/file manager.
+  3. Open ELO.
+  4. Tap Link Discord.
+  5. Sign in at https://elofn.dev/mobile with Discord.
+     - The page shows your ELO Email and ELO Password.
+     - Copy the app-link code if you want to link this install.
+  6. Paste the code into ELO and tap Link account.
+  7. Tap LAUNCH ELO.
 
-The launcher bundles the base game APK. The game downloads/installs its own
-extra content on first launch.
+If the game shows the Elo Email / Elo Password screen:
+  - Go to https://elofn.dev/mobile with Discord.
+  - Copy ELO Email and ELO Password.
+  - Paste them into the game and tap LOG IN.
+  - Or open ELO -> Settings -> Copy login.
 
-Why Android shows a game package:
-- Android does not allow one app to silently run another app's native game code
-  inside itself. Fortnite 9.10 must be installed as its own package
-  (com.epicgames.fortnite), then ELO launches it.
-- ELO is still the only launcher you open. The bundled game build in ELO.apk
-  hides its own app-drawer icon, so only ELO appears in the app list.
-- If you already installed the old Elo FN that showed a second icon, uninstall
-  it once when ELO asks, then tap Set up ELO again. Your ELO account and stats
-  are on the server.
-- Experimental merged test builds: one package, no setup step. Test only; the
-  normal one-icon ELO.apk is still the recommended build.
-  ELO-merged-test.apk (all-ABI Flutter + arm64 game):
-  Size: 130,329,742 bytes
-  SHA-256 BBBC3A1E01DA6D1EFBF4E6B9503B2D934B420DA6A6C2D8FAFBFD451FDE831FBE
-  ELO-merged-test-arm64.apk (arm64-only, use for BlueStacks ARM translation):
-  Size: 114,559,536 bytes
-  SHA-256 D112AEFE03F6E81951AEDFED5903005BFBEC4DE74BB5CC9655398B36339BB66B
+The app stores the game login. If auto sign-in does not work on your device,
+use the copy/paste method above.
 
-Tabs:
-- Home: launch panel, news, Discord profile and live stats.
-- Leaderboard: search, sort, podium and the full player table.
-- Settings: Discord link, accent colour, custom background image (donator
-  perk), appearance, links and about.
-
-Main APK: ELO.apk (universal, one app icon)
-- Size: 155,917,127 bytes
-- SHA-256: 701CF17F5A2A9AFDCA0F62E8AC1F62448F95C00DC4F1E80EB616A41C6A601A03
-- Architectures: x86_64, arm64, armeabi-v7a
-- Version: 1.2.0 (versionCode 3)
-- Signing: debug key (testing build)
-- App label: ELO
-
-Smaller phone-only build: ELO-arm64.apk (one app icon)
-- Size: 122,436,421 bytes
-- SHA-256: 6BDC5128AB168109F921B73D22AB8A842E3D6ECA6DB6B61AB1B8396444452C55
-- arm64 only. Use on a real arm64 phone if you do not need BlueStacks.
-
-Fallback build with the original game package icon:
-- ELO-two-apps.apk - 155,917,127 bytes
-  SHA-256 004FD67ED61C7BC5B78BE5548EE78027496E18E4358BFBB70D2789A6B9A38BF4
-- ELO-two-apps-arm64.apk - 122,436,421 bytes
-  SHA-256 620C6E76B4EB161505FEDD4035452D3820A0451AFA5030EC4E540CBBA3EF773E
-- Use these only if the one-icon game package fails to install or open.
+Legacy two-step builds:
+  ELO.apk         155,917,127 bytes
+                  701CF17F5A2A9AFDCA0F62E8AC1F62448F95C00DC4F1E80EB616A41C6A601A03
+  ELO-arm64.apk   122,436,421 bytes
+                  6BDC5128AB168109F921B73D22AB8A842E3D6ECA6DB6B61AB1B8396444452C55
 
 Notes:
-- Discord linking requires the VPS package applied on the backend. The website
-  page (elofn.dev/mobile) and /api/elo/mobile/link are included in the package.
-- If an older ELO launcher with a different signature is installed, uninstall it first.
-- The bundled game package is com.epicgames.fortnite (ELO 9.10.0).
-- The launcher supports portrait and landscape. The game is landscape-only.
-
-BlueStacks / x86_64 emulator:
-- Use ELO.apk (universal). It includes the x86_64 Flutter engine.
-- The launcher UI runs on BlueStacks; the bundled game APK is still arm64.
-- The installed app label is ELO.
+  - The game package is com.epicgames.fortnite (ELO 9.10.0).
+  - The game icon is hidden; only ELO appears in the app drawer.
+  - Discord linking is required before setup/launch.
+  - Never share your ELO password or Discord token.
