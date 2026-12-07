@@ -41,5 +41,3 @@ the password with anyone.
 
 - Discord: https://discord.gg/elofn
 - Website: https://elofn.dev
-
-The launcher source code is maintained in a separate private repository.
