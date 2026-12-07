@@ -37,11 +37,14 @@ Why Android shows a game package:
 - If you already installed the old Elo FN that showed a second icon, uninstall
   it once when ELO asks, then tap Set up ELO again. Your ELO account and stats
   are on the server.
-- Experimental merged test build: ELO-merged-test.apk contains the launcher and
-  the game in one package. It has no setup step. It is a test build only; the
+- Experimental merged test builds: one package, no setup step. Test only; the
   normal one-icon ELO.apk is still the recommended build.
-  Size: 130,210,146 bytes
-  SHA-256 D834EB31A11D4D4A6E77D1F326D9672CE84738EED16B0E3D82DECAF570DC9660
+  ELO-merged-test.apk (all-ABI Flutter + arm64 game):
+  Size: 130,329,742 bytes
+  SHA-256 BBBC3A1E01DA6D1EFBF4E6B9503B2D934B420DA6A6C2D8FAFBFD451FDE831FBE
+  ELO-merged-test-arm64.apk (arm64-only, use for BlueStacks ARM translation):
+  Size: 114,559,536 bytes
+  SHA-256 D112AEFE03F6E81951AEDFED5903005BFBEC4DE74BB5CC9655398B36339BB66B
 
 Tabs:
 - Home: launch panel, news, Discord profile and live stats.
@@ -51,7 +54,7 @@ Tabs:
 
 Main APK: ELO.apk (universal, one app icon)
 - Size: 155,917,127 bytes
-- SHA-256: 777B8B809C0E8189BAFADEE9C258FF27CBA461F1F7B93B8863673674B83D788A
+- SHA-256: 701CF17F5A2A9AFDCA0F62E8AC1F62448F95C00DC4F1E80EB616A41C6A601A03
 - Architectures: x86_64, arm64, armeabi-v7a
 - Version: 1.2.0 (versionCode 3)
 - Signing: debug key (testing build)
@@ -59,7 +62,7 @@ Main APK: ELO.apk (universal, one app icon)
 
 Smaller phone-only build: ELO-arm64.apk (one app icon)
 - Size: 122,436,421 bytes
-- SHA-256: 09547CB9D588C6E4AAAFA37F72C4FE9C198B16DE569E61626EBFBE9832F711A9
+- SHA-256: 6BDC5128AB168109F921B73D22AB8A842E3D6ECA6DB6B61AB1B8396444452C55
 - arm64 only. Use on a real arm64 phone if you do not need BlueStacks.
 
 Fallback build with the original game package icon:
